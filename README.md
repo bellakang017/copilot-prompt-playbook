@@ -24,9 +24,21 @@ Prompts in each track are based on three principles:
 
 1. **Validated by Microsoft and universities.** Each workflow follows patterns published in Microsoft's official Copilot career guides and tested at institutions like Pace University Career Services (upload → gap analysis → STAR rewrite → verify).
 
+2. **Grounded in self-knowledge.** Each track's first step integrates reflection prompts adapted from Dr. Sonali Joshi's Self-Knowledge Exercise (OCLD) — asking participants to articulate their motivations, values, and strengths before directing Copilot. Better self-awareness = better AI input = better output.
+
 2. **Completable in 60 minutes.** Four steps per track, ~7–8 minutes each. Participants reach the Verify step (minimum viable deliverable) within the 30-minute build window.
 
 3. **Maps to Orchestrate → Verify → Position.** Step 1–2 = Orchestrate (break down the task, direct AI). Step 3 = Verify (catch inflation, apply domain expertise). Step 4 = Position (finish something you can send and talk about in interviews). No lecture. Framework is experienced through doing.
+
+## Self-Knowledge Integration
+
+Each track's Step 1 incorporates reflective prompts adapted from Dr. Sonali's Self-Knowledge Exercise (OCLD/GIGC). Before participants give Copilot their resume or job description, they answer a grounding question about their own motivations and values. This ensures AI output reflects who they are, not just what they've done.
+
+| Track | Reflection Before Prompting |
+|-------|----------------------------|
+| Resume | "What did I learn about myself from my prior work?" |
+| Cover Letter | "What problems do I want to solve? What's non-negotiable for me?" |
+| Presentation | "Why did I choose this topic? What about it matters to me?" |
 
 ## Sources
 
@@ -72,6 +84,7 @@ Design system generated using [UUPM](https://github.com/nextlevelbuilder/ui-ux-p
 ## Credits
 
 Workshop designed by **Bella Kang** · Graduate Global Impact Consultant, OCLD  
+Self-knowledge framework by **Dr. Sonali** · OCLD/GIGC  
 OCLD × Microsoft Copilot · UT Austin
 
 ---
