@@ -425,6 +425,41 @@
             )
           ),
 
+          // Sources
+          React.createElement("section", {
+            style: { background: "#FFFFFF", border: "1px solid #E2E8F0", borderRadius: "12px", padding: "28px", marginBottom: "32px" },
+          },
+            React.createElement("h2", {
+              style: { fontSize: "16px", fontWeight: 600, color: "#0F172A", margin: "0 0 8px 0" },
+            }, "Sources"),
+            React.createElement("p", {
+              style: { fontSize: "13px", color: "#94A3B8", margin: "0 0 16px 0", lineHeight: 1.5 },
+            }, "Prompts in this playbook are based on workflows published by Microsoft and validated at universities."),
+            ...[
+              { label: "Refine Your Resume with Copilot", url: "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/refine-your-resume-with-copilot" },
+              { label: "Optimize Your R\u00e9sum\u00e9 for ATS with Copilot", url: "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/optimize-your-resume-for-ats" },
+              { label: "Create a Great Cover Letter with Copilot", url: "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/cover-letter" },
+              { label: "AI Cover Letter Generator in Word", url: "https://word.cloud.microsoft/create/en/blog/write-cover-letter-with-ai/" },
+              { label: "Nail Your Post-Grad Job Search with Copilot", url: "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/nail-your-post-grad-job-or-internship-search-with-microsoft-copilot/4399622" },
+              { label: "Pace University \u2014 Targeted Resume Instructions Using MS Copilot", url: "https://careerservices.pace.edu/targeted-resume-instructions-using-ms-copilot/" },
+              { label: "UT Austin \u2014 Microsoft Copilot for Campus", url: "https://trecs.utexas.edu/news/microsoft-copilot-now-available-campus" },
+              { label: "Microsoft \u2014 Copilot in Education", url: "https://www.microsoft.com/en-us/education/products/copilot-in-education" },
+            ].map(s =>
+              React.createElement("a", {
+                key: s.label,
+                href: s.url,
+                target: "_blank",
+                rel: "noopener noreferrer",
+                style: {
+                  display: "block", fontSize: "13px", color: "#0078D4",
+                  marginBottom: "8px", lineHeight: 1.5, textDecoration: "none",
+                },
+                onMouseEnter: (e) => { e.target.style.textDecoration = "underline"; },
+                onMouseLeave: (e) => { e.target.style.textDecoration = "none"; },
+              }, s.label)
+            )
+          ),
+
           // Quote
           React.createElement("section", {
             style: { textAlign: "center", padding: "20px 0 12px", marginBottom: "24px" },

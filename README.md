@@ -18,6 +18,34 @@ Built for the OCLD Job Search Workshop (March 31, 2026) at UT Austin.
 
 Every track ends with a Verify step. AI inflates by default. You are the filter.
 
+## Prompt Selection Criteria
+
+Prompts in each track are based on three principles:
+
+1. **Validated by Microsoft and universities.** Each workflow follows patterns published in Microsoft's official Copilot career guides and tested at institutions like Pace University Career Services (upload → gap analysis → STAR rewrite → verify).
+
+2. **Completable in 60 minutes.** Four steps per track, ~7–8 minutes each. Participants reach the Verify step (minimum viable deliverable) within the 30-minute build window.
+
+3. **Maps to Orchestrate → Verify → Position.** Step 1–2 = Orchestrate (break down the task, direct AI). Step 3 = Verify (catch inflation, apply domain expertise). Step 4 = Position (finish something you can send and talk about in interviews). No lecture. Framework is experienced through doing.
+
+## Sources
+
+**Microsoft Official Guides:**
+- [Refine Your Resume with Copilot](https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/refine-your-resume-with-copilot)
+- [Optimize Your Résumé for ATS with Copilot](https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/optimize-your-resume-for-ats)
+- [Create a Great Cover Letter with Copilot](https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/cover-letter)
+- [AI Cover Letter Generator in Word](https://word.cloud.microsoft/create/en/blog/write-cover-letter-with-ai/)
+- [Use Copilot to Help Get the Job You Want](https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/do-more-with-ai/ai-for-professional-life/get-the-job-you-want)
+- [Nail Your Post-Grad Job Search with Copilot](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/nail-your-post-grad-job-or-internship-search-with-microsoft-copilot/4399622)
+
+**University Cases:**
+- [Pace University — Targeted Resume Instructions Using MS Copilot](https://careerservices.pace.edu/targeted-resume-instructions-using-ms-copilot/)
+- [UT Austin — Microsoft Copilot Now Available for Campus](https://trecs.utexas.edu/news/microsoft-copilot-now-available-campus)
+
+**Microsoft Education:**
+- [Copilot in Education](https://www.microsoft.com/en-us/education/products/copilot-in-education)
+- [Copilot Chat Adoption Resources](https://adoption.microsoft.com/en-us/copilot-resources-for-education/)
+
 ## Workshop Kit
 
 | Document | Description |
